@@ -1,0 +1,12 @@
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+*.sln
+*.obj
+*.exe
+package/
+test-output/
+__pycache__/
+node_modules/

@@ -1,0 +1,4 @@
+Room 1 safe=6
+Room 2 safe=1
+Room 3 safe=0
+orbits=858600 checks=28657 errors=0

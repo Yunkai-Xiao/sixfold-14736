@@ -1,0 +1,20 @@
+Prototype.cpp
+ clear 28,2 clear 29,0 clear 29,1 clear 30,0 clear 30,1 drift 0 four 10 safe 6 alias 280
+28 2 vs 2; 29 15 vs 7; 30 15 vs 15; 31 15 vs 7; 32 3 vs 2; 
+ clear 30,0 drift 5 four 6 safe 1 alias 293
+28 6 vs 2; 29 7 vs 7; 30 15 vs 15; 31 11 vs 8; 32 3 vs 1; 
+ drift 11 four 0 safe 0 alias 321
+28 4 vs 4; 29 4 vs 4; 30 5 vs 0; 31 9 vs 9; 32 9 vs 1; 
+chart checks 95850
+friendly 30 -1
+friendly 31 -2
+friendly 31 -1
+friendly 32 -2
+Y 2 first 34 -5
+Y 3 first 34 -5
+Y 4 first 32 -4
+Y 5 first 32 -4
+Y 6 first 33 -4
+Y 7 first 33 -4
+Y 8 first 33 -4
+checks 922650
